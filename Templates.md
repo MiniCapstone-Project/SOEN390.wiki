@@ -1,4 +1,7 @@
-Table of contents: 
+Table of Contents
+* [Acceptance test template](#Acceptance-Test-Template)
+* [Bug Report](#Bug-report)
+* [User Story](#user-story)
 
 ## Acceptance Test Template
 
