@@ -1,0 +1,1 @@
+A guide for using Git efficiently in a team environment 
