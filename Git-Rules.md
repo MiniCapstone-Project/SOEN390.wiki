@@ -35,14 +35,14 @@ git push origin Name-of-Branch
 - **Avoid vague messages** like "fixed some bugs" or "updated code." Be as specific as possible.
 
 ## Branches
-* `master` or `main`: Production-ready branch. Can only be merged to using the PR model. Only `develop` can be merged to `master`.
+* `master` or `main`: Production-ready branch. Can only be merged to using the PR model.
 * `US-#`: Feature branches. Used to develop new features for the project. Please name it according to the User Story number.
 * `BUG-#`: Used for bug fixing. Please name it according to the Bug number.
 
 ### Creating a New Branch
 We will be basing all our branches from the `main` branch. 
 
-1. Go to your `develop` branch:
+1. Go to your `main` branch:
 ```
 git checkout main
 ```
@@ -50,7 +50,7 @@ git checkout main
 ```
 git pull
 ```
-3. Create a new branch based off of `develop`:
+3. Create a new branch based off of `main`:
 ```
 git branch Name-of-Branch
 Ex: Bug-1 , US-1
