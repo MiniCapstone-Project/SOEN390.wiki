@@ -1,10 +1,17 @@
 A guide for using Git efficiently in a team environment 
 
 Table of Contents
+* [Cloning a Repo](#cloning-a-repository)
 * [Making a Normal Commit](#making-a-normal-commit)
 * [Branches](#branches)
 * [Creating a New Branch](#creating-a-new-branch)
 * [Making a PR](#making-a-pr)
+
+## Cloning a Repository
+To Start working you should clone the repository.
+```
+git clone https://github.com/adssib/SOEN390.git
+```
 
 ## Making a Normal Commit
 When committing your code changes, ensure that your commit is clear, concise, and provides context for others on your team. Here's how to make a standard commit:
