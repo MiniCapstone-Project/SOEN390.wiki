@@ -5,3 +5,7 @@ The following standards are being considered for commit messages
 - https://www.conventionalcommits.org/en/v1.0.0/
 
 ## branching workflows
+Under consideration: 
+- main, dev
+- forking workflow
+- public
