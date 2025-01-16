@@ -13,6 +13,7 @@ Table of Contents
 **Resources:**
 
 * User Story: [Here goes a URL to the corresponding User Story];
+---
 
 ## Bug Report
 
@@ -38,6 +39,8 @@ Table of Contents
 ### Additional Details/Screenshots
 [Provide any additional context, error messages, or screenshots.]
 
+---
+
 ## User Story
 
 **As a [role],**
@@ -58,4 +61,55 @@ Table of Contents
 **Resources:**
 
 * Mockups: [Here goes a URL to or the name of the mockup(s) in inVision];
+---
 
+## Refactoring Task Template
+
+### Refactoring Description:
+- Explain what part of the code needs to be refactored, why it needs to be refactored, and the expected benefits (e.g., improved readability, performance improvements, better modularity, etc.).
+
+### Types of Refactoring:
+- List the types of refactoring you've implemented (e.g., "Encapsulation", "Rename Variable", "Extract Method", "Replace Loop with Pipeline", etc.).
+
+### Code Area:
+- Specify which files, functions, or modules will be modified as part of this refactoring.
+
+### Refactoring Strategy:
+- Choose the strategy you will use for this refactoring task:
+  - Improve code readability
+  - Optimize performance
+  - Modularize code
+  - Remove duplicated code
+  - Other (please describe in the description)
+
+### Test Coverage:
+- Specify any new or existing tests that should be written or run to validate the refactored code.
+
+### Additional Details:
+- Provide any extra context or considerations for the refactoring task (e.g., challenges, risks, or dependencies).
+
+---
+
+## Security Report Template
+
+### Security Issue Description:
+- Describe the vulnerability, exploit, or risk you’ve encountered.
+- Include any important details that can help us understand the issue.
+
+### Security Level:
+- How severe is the vulnerability?
+  - Low
+  - Medium
+  - High
+  - Critical
+
+### Infected Systems/Components:
+- Which systems or components are affected by this vulnerability?
+  - Frontend/UI
+  - Backend
+  - Authentication
+  - Third-party integrations
+  - Other (please specify in description)
+
+### Additional Details:
+- Provide any extra context, evidence, or details about the security issue (e.g., logs, screenshots, or other supporting information).
