@@ -5,7 +5,6 @@ Table of Contents
 * [Branches](#branches)
 * [Creating a New Branch](#creating-a-new-branch)
 * [Making a PR](#making-a-pr)
-* [Commit Messages](#Commit-Messages)
 
 ## Making a Normal Commit
 When committing your code changes, ensure that your commit is clear, concise, and provides context for others on your team. Here's how to make a standard commit:
@@ -66,11 +65,5 @@ This PR references issue(s) #4
 4. Fix any merge conflicts.
 5. At least 1 teammate has to approve the PR before it gets merged.
 6. Once merged, close your GitHub issue.
-
-## Commit Messages
-1. Always if possible mention the issue number correspanding to the commit you will make if possible by using 
-```
-git commit -m "Adding code for US: #4" 
-```
 
 
