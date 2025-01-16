@@ -9,3 +9,6 @@ Under consideration:
 - main, dev
 - forking workflow
 - public
+
+## keywords to indicate requirement levels
+ - https://www.rfc-editor.org/bcp/bcp14.txt
