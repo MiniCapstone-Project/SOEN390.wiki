@@ -2,6 +2,8 @@ Table of Contents
 * [Acceptance test template](#Acceptance-Test-Template)
 * [Bug Report](#Bug-report)
 * [User Story](#user-story)
+* [Refactoring](#Refactoring-Task-Template)
+* [Security](#security-report-template)
 
 ## Acceptance Test Template
 
