@@ -1,10 +1,32 @@
 A guide for using Git efficiently in a team environment 
 
 Table of Contents
+* [Making a Normal Commit](#making-a-normal-commit)
 * [Branches](#branches)
 * [Creating a New Branch](#creating-a-new-branch)
 * [Making a PR](#making-a-pr)
 * [Commit Messages](#Commit-Messages)
+
+## Making a Normal Commit
+When committing your code changes, ensure that your commit is clear, concise, and provides context for others on your team. Here's how to make a standard commit:
+
+1. Stage your changes:
+```
+git add .
+```
+2. Commit your changes with a message that describes what was done, ideally (if possible) linking to an issue:
+```
+git commit -m "Fixed login bug (Bug #3)"
+```
+3. Till now your commits are local, to push them to the remote repository: 
+```
+git push origin Name-of-Branch
+```
+
+### Tips for Normal Commits:
+- **Small, frequent commits** are better than large, infrequent ones. This helps with tracking progress and makes it easier to troubleshoot.
+- **Describe the purpose** of the changes clearly in the commit message. Focus on what was changed, why it was done, and how it addresses the issue.
+- **Avoid vague messages** like "fixed some bugs" or "updated code." Be as specific as possible.
 
 ## Branches
 * `master` or `main`: Production-ready branch. Can only be merged to using the PR model. Only `develop` can be merged to `master`.
@@ -50,3 +72,5 @@ This PR references issue(s) #4
 ```
 git commit -m "Adding code for US: #4" 
 ```
+
+
