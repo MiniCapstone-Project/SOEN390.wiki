@@ -1,4 +1,4 @@
-## commit message
+## Conventionnal Commits
 The following standards are being considered for commit messages
 - https://github.com/angular/angular/blob/main/CONTRIBUTING.md
 - https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit#
